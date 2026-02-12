@@ -9,7 +9,6 @@ export default function App() {
     agree: false,
   });
 
-  // Hard-coded table data to simulate submissions (per instructions)
   const users = [
     { id: 1, firstName: "Ava", lastName: "Johnson", email: "ava@email.com" },
     { id: 2, firstName: "Noah", lastName: "Brown", email: "noah@email.com" },
@@ -26,13 +25,13 @@ export default function App() {
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    // For this assignment we simulate only; no real submission required.
+
     alert("Form submitted (demo). Check required fields validation!");
   };
 
   return (
     <div id="home">
-      {/* Part 4: Responsive Navbar */}
+      {/*  Responsive Navbar */}
       <nav className="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
         <div className="container">
           <a className="navbar-brand fw-bold" href="#home">
@@ -73,7 +72,7 @@ export default function App() {
         </div>
       </nav>
 
-      {/* Part 3: Fluid Image Section */}
+      {/* Fluid Image Section */}
       <div className="container-fluid p-0">
         <img
           className="img-fluid w-100 hero-img"
@@ -100,7 +99,7 @@ export default function App() {
           />
         </section>
 
-        {/* Part 1: Registration Form */}
+        {/*Registration Form */}
         <section className="mb-5">
           <h2 className="h4 fw-bold mb-3">Registration Form</h2>
 
@@ -211,7 +210,7 @@ export default function App() {
           </p>
         </section>
 
-        {/* Part 2: Table */}
+        {/* Table */}
         <section className="mb-5">
           <h2 className="h4 fw-bold mb-3">Registered Users (Sample Data)</h2>
 
@@ -239,7 +238,7 @@ export default function App() {
           </div>
         </section>
 
-        {/* Part 3: Buttons with utilities */}
+        {/* Buttons with utilities */}
         <section className="mb-5">
           <h2 className="h4 fw-bold mb-3">Buttons</h2>
 
@@ -270,9 +269,3 @@ export default function App() {
     </div>
   );
 }
-
-/**
- * Optional: If your instructor requires Bootstrap validation behavior (green/red outlines),
- * you can add a tiny script to apply "was-validated" on submit.
- * Ask me and I’ll plug it in cleanly.
- */
